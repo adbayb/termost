@@ -9,6 +9,7 @@
 		"clean": "stack clean",
 		"fix": "stack fix",
 		"install": "stack install && pnpm --filter termost build",
+		"migrate": "stack migrate",
 		"release:changelog": "stack release --changelog",
 		"release:publish": "stack release --publish",
 		"release:snapshot": "stack release --snapshot",
@@ -18,18 +19,18 @@
 		"watch": "stack watch"
 	},
 	"devDependencies": {
-		"@adbayb/stack": "3.2.1",
-		"@types/node": "24.13.3"
+		"@adbayb/stack": "3.10.0",
+		"@types/node": "26.6.11"
 	},
 	"devEngines": {
 		"packageManager": {
 			"name": "pnpm",
-			"version": "^11.0.0",
+			"version": "12.25.1",
 			"onFail": "download"
 		},
 		"runtime": {
 			"name": "node",
-			"version": "^24.0.0",
+			"version": "26.14.0",
 			"onFail": "error"
 		}
 	}

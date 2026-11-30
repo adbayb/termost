@@ -17,3 +17,12 @@ publicHoistPattern:
     - "*turbo*"
     - "*typescript*"
     - "*types*"
+permissions:
+    "@adbayb/stack":
+        skills: true
+    esbuild:
+        build: true
+skills:
+    dirs:
+        - .agents/skills
+        - .claude/skills
