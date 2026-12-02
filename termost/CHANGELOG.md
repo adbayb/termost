@@ -1,5 +1,11 @@
 # termost
 
+## 2.0.1
+
+### Patch Changes
+
+- [`c1db8a0`](https://github.com/adbayb/termost/commit/c1db8a0bdfcff46e349fce1dfbdd51e5e6c41022) Thanks [@adbayb](https://github.com/adbayb)! - Update @clack/prompts to v1.9.0.
+
 ## 2.0.0
 
 ### Major Changes
