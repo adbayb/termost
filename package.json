@@ -20,17 +20,17 @@
 	},
 	"devDependencies": {
 		"@adbayb/stack": "3.10.0",
-		"@types/node": "26.6.11"
+		"@types/node": "26.6.12"
 	},
 	"devEngines": {
 		"packageManager": {
 			"name": "pnpm",
-			"version": "12.25.1",
+			"version": "12.29.0",
 			"onFail": "download"
 		},
 		"runtime": {
 			"name": "node",
-			"version": "26.14.0",
+			"version": "26.15.1",
 			"onFail": "error"
 		}
 	}
