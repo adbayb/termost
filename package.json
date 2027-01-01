@@ -19,7 +19,7 @@
 		"watch": "stack watch"
 	},
 	"devDependencies": {
-		"@adbayb/stack": "3.10.0",
+		"@adbayb/stack": "3.10.3",
 		"@types/node": "26.6.11"
 	},
 	"devEngines": {
